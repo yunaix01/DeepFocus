@@ -1,0 +1,3 @@
+<resources>
+    <style name="Theme.DeepFocus" parent="android:Theme.Material.NoActionBar" />
+</resources>

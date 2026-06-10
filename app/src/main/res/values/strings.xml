@@ -1,0 +1,5 @@
+<resources>
+<string name="app_name">Deep Focus</string>
+<string name="accessibility_service_description">Monitors app usage to block distractions and enable Simple Phone Mode</string>
+<string name="default_web_client_id">YOUR_WEB_CLIENT_ID</string>
+</resources>
